@@ -1,7 +1,11 @@
 # Welcome to the perfect-pick wiki!
 
+팀명 : 티제이-팀 (TJ팀)
 
-### 서비스 개요
+프로젝트명 : 퍼펙트 픽 Perfect Pick
+<br>
+
+서비스 개요
 + 카테고리 : 커머스 > 전자제품
 + 컨셉 : 맞춤형 제품 추천 플랫폼
 <br>
