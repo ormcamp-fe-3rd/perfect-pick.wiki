@@ -1,6 +1,5 @@
 # Welcome to the perfect-pick wiki!
 
-<br>
 
 ### 서비스 개요
 + 카테고리 : 커머스 > 전자제품
@@ -10,3 +9,10 @@
 + 카테고리 분류
   + 상품구분 : 스마트폰 / 태블릿 / 노트북 / 웨어러블
   + 옵션 : Top10 / 특가상품
+
+## 기술스택
++ **React**
++ **TypeScript**
++ **Tailwind CSS**
++ **Node.js**
++ **MongoDB**
