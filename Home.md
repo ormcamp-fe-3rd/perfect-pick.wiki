@@ -1,5 +1,10 @@
 # 프로젝트 설명
 
+
+![icon](https://github.com/user-attachments/assets/552be976-214c-42c7-9e32-9f7be7044fd2)
+
+<br>
+
 - perfect-pick은 사용자가 원하는 전자제품을 쉽고 빠르게 구매할 수 잇는 전자제품 쇼핑몰 사이트 입니다
 
 - 스마트폰, 태블릿, 노트북, 웨어러블 디바이스를 제공합니다.
