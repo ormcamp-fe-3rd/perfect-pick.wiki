@@ -19,7 +19,7 @@
 <img src="https://img.shields.io/badge/node.js-5FA04E?style=for-the-badge&logo=node.js&logoColor=white">
 <img src="https://img.shields.io/badge/vite-646CFF?style=for-the-badge&logo=vite&logoColor=white">
 <img src="https://img.shields.io/badge/mongoDB-47A248?style=for-the-badge&logo=MongoDB&logoColor=white">
-<img src="https://github.com/user-attachments/assets/5feee324-03e4-4f4b-bdd6-b34a235cd1c2" width="30" height="30">
+<img src="https://img.shields.io/badge/HeadlessUI-blue?style=for-the-badge&logo=HeadlessUI">
 
 <br>
 
